@@ -28,3 +28,35 @@ function type() {
 }
 
 type();
+
+// Analytics text typing animation
+const analyticsElement = document.querySelector('.analyticsText');
+const analyticsSentences = [
+  { text: "الخطوة الثانية: شاهد الإحصائيات", rtl: true },
+  { text: "Step Two: View Analytics", rtl: false }
+];
+
+let ai = 0; 
+let aj = 0; 
+let aDeleting = false;
+
+function analyticsType() {
+  const current = analyticsSentences[ai];
+  analyticsElement.style.direction = current.rtl ? "rtl" : "ltr";
+  analyticsElement.textContent = current.text.substring(0, aj);
+
+  if (!aDeleting) {
+    if (aj < current.text.length) aj++;
+    else aDeleting = true;
+  } else {
+    if (aj > 0) aj--;
+    else {
+      aDeleting = false;
+      ai = (ai + 1) % analyticsSentences.length; 
+    }
+  }
+
+  setTimeout(analyticsType, aDeleting ? 90 : 150);
+}
+
+analyticsType();

@@ -7,6 +7,7 @@
   <title>Tech Hub</title>
   <link rel="stylesheet" href="styles.css">
   <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet"><!--for pixel font-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
 </head>
 
@@ -37,26 +38,46 @@
           <!-- Top row -->
           <div class="game-grid-row">
             <div><!-- 1 -->
-              <div class="game-box"></div>
+              <a href="#" class="game-link" data-game="human-vs-ai">
+                <div class="game-box">
+                  <i class="fa-solid fa-robot game-icon"></i>
+                </div>
+              </a>
               <p class="game-title">Human VS AI</p>
             </div>
             <div ><!-- 2 -->
-              <div class="game-box"></div>
+              <a href="https://bayanhattari.github.io/RealOrFakeEmail/" target="_blank" class="game-link" data-game="fake-or-real">
+                <div class="game-box">
+                  <i class="fa-solid fa-envelope-open-text game-icon"></i>
+                </div>
+              </a>
               <p class="game-title">Fake OR Real</p>
             </div>
             <div ><!-- 3 -->
-              <div class="game-box"></div>
+              <a href="https://yara-gimu.github.io/Cyber-Detective-Cybersecurity-Scenario/" target="_blank" class="game-link" data-game="cybertrace">
+                <div class="game-box">
+                  <i class="fa-solid fa-user-secret game-icon"></i>
+                </div>
+              </a>
               <p class="game-title">CyberTrace</p>
             </div>
           </div>
           <!-- Bottom row -->
           <div class="game-grid-row">
             <div ><!-- 4 -->
-              <div class="game-box"></div>
+              <a href="https://danyahba.github.io/The-Countdown-Button/" target="_blank" class="game-link" data-game="countdown">
+                <div class="game-box">
+                  <i class="fa-solid fa-stopwatch game-icon"></i>
+                </div>
+              </a>
               <p class="game-title">Countdown</p>
             </div>
             <div > <!-- 5 -->
-              <div class="game-box"></div>
+              <a href="https://medoveiol.github.io/Timeline/" target="_blank" class="game-link" data-game="guess-timeline">
+                <div class="game-box">
+                  <i class="fa-solid fa-timeline game-icon"></i>
+                </div>
+              </a>
               <p class="game-title">Guess The Timeline</p>
             </div>
           </div>
@@ -85,27 +106,47 @@
         <div class="analytics-grid">
           <!-- Top row -->
           <div class="analytics-grid-row">
-            <div><!-- 1 -->
-              <div class="analytics-box"></div>
+            <div class="dashboard-container" data-game="human-vs-ai">
+              <div class="analytics-box dashboard-box" id="dashboard-human-vs-ai">
+                <div class="dashboard-content">
+                  <div class="loading">Loading...</div>
+                </div>
+              </div>
               <p class="analytics-game-title">Human VS AI</p>
             </div>
-            <div ><!-- 2 -->
-              <div class="analytics-box"></div>
+            <div class="dashboard-container" data-game="fake-or-real">
+              <div class="analytics-box dashboard-box" id="dashboard-fake-or-real">
+                <div class="dashboard-content">
+                  <div class="loading">Loading...</div>
+                </div>
+              </div>
               <p class="analytics-game-title">Fake OR Real</p>
             </div>
-            <div ><!-- 3 -->
-              <div class="analytics-box"></div>
+            <div class="dashboard-container" data-game="cybertrace">
+              <div class="analytics-box dashboard-box" id="dashboard-cybertrace">
+                <div class="dashboard-content">
+                  <div class="loading">Loading...</div>
+                </div>
+              </div>
               <p class="analytics-game-title">CyberTrace</p>
             </div>
           </div>
           <!-- Bottom row -->
           <div class="analytics-grid-row">
-            <div ><!-- 4 -->
-              <div class="analytics-box"></div>
+            <div class="dashboard-container" data-game="countdown">
+              <div class="analytics-box dashboard-box" id="dashboard-countdown">
+                <div class="dashboard-content">
+                  <div class="loading">Loading...</div>
+                </div>
+              </div>
               <p class="analytics-game-title">Countdown</p>
             </div>
-            <div > <!-- 5 -->
-              <div class="analytics-box"></div>
+            <div class="dashboard-container" data-game="guess-timeline">
+              <div class="analytics-box dashboard-box" id="dashboard-guess-timeline">
+                <div class="dashboard-content">
+                  <div class="loading">Loading...</div>
+                </div>
+              </div>
               <p class="analytics-game-title">Guess The Timeline</p>
             </div>
           </div>
@@ -119,6 +160,7 @@
 
 
   <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.51/build/spline-viewer.js"></script>  <!-- for 3d robot -->
+  <script src="dashboard.js"></script>
   <script src="script.js"></script>
 
   <br>
